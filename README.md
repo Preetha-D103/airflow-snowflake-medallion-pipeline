@@ -173,13 +173,3 @@ This project demonstrates practical experience with:
 * Alerting and monitoring for pipeline failures.
 * Dashboard integration using Power BI or Tableau.
 * CI/CD pipeline for automated deployment.
-
----
-
-## 👩‍💻 Author
-
-**Preetha D**
-
-Master's in Mathematics | Data Engineering & AI Enthusiast
-
-This project was built to gain hands-on experience in designing production-style ETL pipelines using Apache Airflow, Snowflake, Docker, and SQL.
